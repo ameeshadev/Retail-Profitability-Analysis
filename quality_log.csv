@@ -1,0 +1,8 @@
+quality_check,result,action
+Original Records,525,Input dataset loaded
+Exact Duplicates,25,Removed duplicate rows
+Records After Deduplication,500,First occurrence retained
+Invalid Dates,10,Quarantined invalid dates
+Missing Unit Prices,8,Quarantined missing prices
+Quarantined Records,17,Invalid records separated
+Clean Records,483,Valid records retained

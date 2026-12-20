@@ -1,0 +1,22 @@
+RETAIL PROFITABILITY PROJECT
+VALIDATION TESTING
+
+Test 1: Normal Input
+Expected: 525 records loaded and duplicates removed.
+Observed: 500 records after removing 25 exact duplicates.
+Status: PASS
+
+Test 2: Missing Unit Price
+Expected: Records with missing prices should be quarantined.
+Observed: 8 records identified with missing prices.
+Status: PASS
+
+Test 3: Invalid Dates
+Expected: Invalid dates should be quarantined.
+Observed: 10 records identified with invalid dates.
+Status: PASS
+
+Final Result:
+483 clean records
+17 quarantined records
+25 exact duplicates removed

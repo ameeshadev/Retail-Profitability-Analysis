@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal Input,Remove exact duplicates and clean valid records,525 input rows and 500 rows after deduplication,PENDING,clean_transactions.csv
+T02,Missing Input,Program should show an error if input file is missing,To be tested,PENDING,validation_evidence.txt
+T03,Negative Price,Negative unit_price should be rejected,To be tested,PENDING,validation_evidence.txt
