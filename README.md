@@ -42,6 +42,7 @@ This project focuses on cleaning retail transaction data and analyzing sales and
 - Region-wise Sales Analysis
 - Region-wise Profit Analysis
 - Category-wise Profit Analysis
+- ![Retail Profitability Dashboard](Dashboard%20Screenshot.png)
 
 ## Output Files
 - retail-sales-cleaned.csv
