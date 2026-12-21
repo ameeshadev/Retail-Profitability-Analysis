@@ -53,3 +53,24 @@ This project focuses on cleaning retail transaction data and analyzing sales and
 
 ## Conclusion
 This project demonstrates practical skills in data cleaning, data analysis and visualization using Python and Power BI.
+## Task 2: Retail Sales & Profitability Analysis
+
+### Objective
+Analyze retail sales, costs, gross profit, profit margins, and returns.
+
+### Key Findings
+- Highest monthly sales: March – ₹1,50,400
+- Highest monthly gross profit: May – ₹51,560.21
+- Highest category sales: Home – ₹1,90,450
+- Highest category gross margin: Home – 36.02%
+- Lowest category return rate: Office – 6.03%
+
+### Tools Used
+- Microsoft Excel / WPS Office
+- Data Analysis
+- GitHub
+
+### Project Files
+- Task2_Retail_Sales_Margin_Analysis.xlsx
+- Task2_Validation_Evidence.csv
+- README_Task2_Findings.md
