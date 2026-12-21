@@ -1,58 +1,101 @@
-# Retail Profitability Analysis – Task 2
+📊 Retail Profitability Analysis – Task 2
 
-## Project Overview
-This project analyzes retail transaction data to understand sales, costs, gross profit, profit margins, and product returns.
+📌 Project Overview
 
-## Objectives
-- Calculate net sales and gross profit.
-- Analyze monthly and category-wise performance.
-- Review return rates.
-- Identify important business findings.
+This project focuses on analyzing retail sales data to understand sales performance, costs, gross profit, profit margins, and product returns.
 
-## KPI Definitions
-- **Net Sales:** Sum of quantity × unit price for valid, non-returned transactions.
-- **Cost:** Sum of quantity × unit cost for the same valid, non-returned transactions.
-- **Gross Profit:** Net Sales − Cost.
-- **Gross Margin (%):** Gross Profit ÷ Net Sales × 100.
-- **Return Rate (%):** Returned valid transactions ÷ all valid transactions × 100.
+The objective is to transform retail transaction data into meaningful business insights using data analysis and visualization.
 
-## Monthly Findings
-- Highest net sales: March – ₹150,400.00.
-- Highest gross profit: May – ₹51,560.21.
-- Highest gross margin: February – 37.13%.
-- Lowest return rate: May – 3.96%.
-- Lowest net sales: January – ₹122,380.00.
+🎯 Project Objectives
 
-## Category Findings
-- Home had the highest net sales: ₹190,450.00.
-- Home had the highest gross profit: ₹68,606.18.
-- Home had the highest gross margin: 36.02%.
-- Office had the lowest return rate: 6.03%.
-- Electronics had the highest return rate: 10.08%.
+- Calculate net sales, total cost, and gross profit.
+- Analyze monthly sales and profitability.
+- Compare category-wise performance.
+- Evaluate product return rates.
+- Identify important business insights.
+- Validate input data quality.
 
-## Methodology
-1. Use the cleaned retail transaction data from Task 1.
-2. Exclude returned transactions from net sales and cost calculations.
-3. Calculate net sales, cost, gross profit, and gross margin.
-4. Group results by month and category.
-5. Calculate return rates using valid transaction counts.
-6. Review the workbook summaries and document findings.
+🛠️ Tools & Technologies
 
-## Validation
-The analysis should be checked with at least these cases:
-1. **Normal input:** Confirm that valid sales and profit calculations match the KPI formulas.
-2. **Empty or missing input:** Confirm that the workflow handles an empty or missing input file without producing misleading totals.
-3. **Invalid input:** Confirm that invalid values or constraint violations are flagged or handled according to the cleaning rules.
+- Python
+- Pandas
+- Microsoft Excel / WPS Office
+- Power BI
+- GitHub
+- CSV
 
-Record the expected result, observed result, and evidence for each validation case in the supplied validation evidence file.
+📈 Key Performance Indicators
 
-## Assumptions and Limitations
-- Returned transactions are excluded from net sales and cost calculations.
-- The analysis is based on the supplied retail dataset.
-- Findings describe the available dataset and should not be treated as forecasts.
-- Any missing or invalid values should be handled using the documented cleaning rules from Task 1.
+KPI| Result
+Net Sales| ₹6,99,180.00
+Total Cost| ₹4,54,517.12
+Gross Profit| ₹2,44,662.88
+Gross Margin| 34.99%
 
-## Files
-- Analysis workbook: `Task2_Retail_Sales_Margin_Analysis.xlsx`
-- Validation evidence: `Task2_Validation_Evidence.csv`
-- This README: `README_Task2_Findings.md`
+KPI Formulas
+
+- Net Sales = Quantity × Unit Price
+- Cost = Quantity × Unit Cost
+- Gross Profit = Net Sales − Cost
+- Gross Margin (%) = (Gross Profit / Net Sales) × 100
+- Return Rate (%) = (Returned Transactions / Valid Transactions) × 100
+
+📅 Monthly Analysis
+
+- Highest Net Sales: March – ₹1,50,400.00
+- Highest Gross Profit: May – ₹51,560.21
+- Highest Gross Margin: February – 37.13%
+- Lowest Return Rate: May – 3.96%
+
+🏷️ Category Analysis
+
+- Highest Net Sales: Home – ₹1,90,450.00
+- Highest Gross Profit: Home – ₹68,606.18
+- Highest Gross Margin: Home – 36.02%
+- Lowest Return Rate: Office – 6.03%
+- Highest Return Rate: Electronics – 10.08%
+
+🔄 Project Workflow
+
+1. Understand the raw retail dataset.
+2. Clean and prepare transaction data.
+3. Calculate sales, cost, and profitability KPIs.
+4. Perform monthly and category-wise analysis.
+5. Analyze regional profitability.
+6. Create an analytical workbook and Power BI dashboard.
+7. Perform input validation tests.
+8. Document findings and results.
+
+🧪 Input Validation
+
+Three validation scenarios were considered:
+
+Test Case| Observed Result| Status
+Normal Input| Workbook KPI values available; formula-level verification pending| Pending
+Empty Input| Validation script identified a completely empty CSV file| Pass
+Invalid Input| Script detected negative quantity, non-numeric unit price, invalid date, and invalid returned value| Pass
+
+Note: Empty and invalid input results represent tests of the Python validation script. They do not establish that the complete workbook workflow handles these cases automatically.
+
+💡 Key Business Insights
+
+- March recorded the highest monthly net sales.
+- May generated the highest monthly gross profit.
+- February achieved the highest gross margin.
+- Home category performed strongly in sales and profitability.
+- Office category recorded the lowest return rate.
+
+📁 Project Files
+
+- "Task2_Retail_Sales_Margin_Analysis.xlsx" – Analysis workbook
+- "Retail_Profitability_Dashboard.pbix" – Power BI dashboard
+- "README_Task2_Findings.md" – Project documentation
+- "retail-sales-raw.csv" – Raw dataset
+- "retail-sales-cleaned.csv" – Cleaned dataset
+- "clean_data.py" – Data cleaning script
+
+📝 Conclusion
+
+This project demonstrates practical data analytics skills, including data cleaning, KPI calculations, profitability analysis, data validation, and business reporting.
+
+It helped develop hands-on experience in Python, Pandas, Excel, Power BI, and GitHub.
