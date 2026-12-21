@@ -1,0 +1,4 @@
+﻿test_case,expected_result,observed_result,evidence,status
+Normal input,"Valid non-returned transactions calculate net sales, cost, gross profit and margin using the KPI formulas.",Pending verification,Record workbook check or calculation screenshot after testing.,Pending
+Empty or missing input,Workflow handles an empty or missing input without showing misleading sales or profit totals.,Pending verification,Record the empty/missing input test result or screenshot.,Pending
+Invalid input / constraint violation,Invalid values or constraint violations are flagged or handled according to the documented cleaning rules.,Pending verification,Record the invalid-input test result or screenshot.,Pending
