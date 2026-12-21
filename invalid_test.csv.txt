@@ -1,0 +1,2 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned,total_sales
+ORD-9999,invalid-date,North,Electronics,-5,abc,100,2,0
