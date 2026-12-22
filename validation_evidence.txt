@@ -1,22 +1,23 @@
-RETAIL PROFITABILITY PROJECT
-VALIDATION TESTING
+RETAIL PROFITABILITY ANALYSIS – VALIDATION EVIDENCE
 
-Test 1: Normal Input
-Expected: 525 records loaded and duplicates removed.
-Observed: 500 records after removing 25 exact duplicates.
-Status: PASS
+Test Case 1: Region Filter
+Expected Result: KPI cards and charts should update when a region is selected.
+Observed Result: KPI values and charts changed when different regions were selected.
+Status: Passed
 
-Test 2: Missing Unit Price
-Expected: Records with missing prices should be quarantined.
-Observed: 8 records identified with missing prices.
-Status: PASS
+Test Case 2: Date Filter
+Expected Result: Dashboard values should update based on the selected date range.
+Observed Result: Dashboard values changed when the date range was modified.
+Status: Passed
 
-Test 3: Invalid Dates
-Expected: Invalid dates should be quarantined.
-Observed: 10 records identified with invalid dates.
-Status: PASS
+Test Case 3: Reset Filters
+Expected Result: Dashboard should return to the overall data view after resetting filters.
+Observed Result: All KPI cards returned to the overall values.
+Status: Passed
 
-Final Result:
-483 clean records
-17 quarantined records
-25 exact duplicates removed
+Test Case 4: Dashboard Display
+Expected Result: KPI cards and charts should display correctly.
+Observed Result: Dashboard displayed the KPI cards and charts.
+Status: Passed
+
+Note: This project uses sample retail sales data for demonstration purposes.
